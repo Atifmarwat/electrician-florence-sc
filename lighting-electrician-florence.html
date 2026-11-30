@@ -705,6 +705,50 @@
             .floating-call .call-btn { width: 60px; height: 60px; font-size: 26px; }
             .contact-phone { font-size: 26px; }
         }
+
+        /* ============ NEW STICKY MOBILE CALL BAR ============ */
+.sticky-mobile-bar {
+    display: none;
+}
+@media (max-width: 768px) {
+    .sticky-mobile-bar {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #ffffff;
+        border-top: 1px solid #e2e8f0;
+        box-shadow: 0 -6px 20px -10px rgba(0,0,0,0.25);
+    }
+    .sticky-mobile-bar a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px 0;
+        font-weight: 600;
+        font-size: 15px;
+        color: #ffffff;
+        background: #d97706; /* accent orange */
+        text-decoration: none;
+        font-family: 'Oswald', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+    }
+    .sticky-mobile-bar a:active {
+        background: #b45309;
+    }
+    .sticky-mobile-bar svg {
+        width: 20px;
+        height: 20px;
+    }
+    /* Body ko neeche space dena zaroori hai */
+    body {
+        padding-bottom: 56px;
+    }
+}
     </style>
 </head>
 <body>
@@ -1123,10 +1167,13 @@
         </div>
     </footer>
 
-    <!-- Floating Call Button -->
-    <div class="floating-call">
-        <a href="tel:+18436284022" class="call-btn"><span>📞</span></a>
-    </div>
+<!-- ================= STICKY MOBILE CALL BAR ================= -->
+<div class="sticky-mobile-bar">
+    <a href="tel:18436284022">
+        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M2 4a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V4z"/></svg>
+        Call Now to Talk to a Specialist
+    </a>
+</div>
 
     <!-- Schema -->
     <script type="application/ld+json">
