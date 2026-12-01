@@ -326,7 +326,7 @@
         .contact-banner {
             background: var(--gradient-hero);
             color: var(--white);
-            padding: 75px 0;
+            padding: 70px 0;
             position: relative;
             overflow: hidden;
         }
@@ -399,7 +399,7 @@
         }
         .contact-main-grid {
             display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
+            grid-template-columns: 1.2fr 0.8fr;
             gap: 40px;
             align-items: start;
         }
@@ -408,7 +408,7 @@
             background: var(--white);
             border: 1px solid #E0F2FE;
             border-radius: 22px;
-            padding: 40px;
+            padding: 36px;
             box-shadow: 0 8px 25px rgba(12,74,110,0.06);
         }
         .contact-form-card h2 {
@@ -422,83 +422,23 @@
         .contact-form-card > p {
             color: var(--text-muted);
             font-size: 16px;
-            margin-bottom: 26px;
+            margin-bottom: 22px;
         }
 
-        .form-row {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 18px;
-        }
-        .form-group {
-            margin-bottom: 18px;
-        }
-        .form-group label {
-            display: block;
-            font-weight: 700;
-            font-size: 14px;
-            color: var(--deep-navy);
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-        }
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
+        /* LeadSmart Iframe Container */
+        .lead-iframe-wrapper {
             width: 100%;
-            padding: 13px 16px;
-            border: 1.5px solid #CBD5E1;
-            border-radius: 12px;
-            font-family: 'Source Sans 3', sans-serif;
-            font-size: 16px;
-            color: var(--text-dark);
             background: #F8FCFF;
-            transition: all 0.25s ease;
+            border: 1px solid #BAE6FD;
+            border-radius: 16px;
+            padding: 12px;
+            overflow: hidden;
         }
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--primary);
-            background: var(--white);
-            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.14);
-        }
-        .form-group textarea {
-            min-height: 125px;
-            resize: vertical;
-        }
-
-        .submit-btn {
+        .lead-iframe-wrapper iframe {
+            display: block;
             width: 100%;
-            background: var(--gradient-trust);
-            color: var(--white);
-            padding: 17px 28px;
+            min-height: 560px;
             border: none;
-            border-radius: 12px;
-            font-family: 'Oswald', sans-serif;
-            font-weight: 700;
-            font-size: 18px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            cursor: pointer;
-            box-shadow: var(--shadow-soft);
-            transition: all 0.3s ease;
-        }
-        .submit-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 14px 30px rgba(14, 165, 233, 0.3);
-        }
-
-        .form-success-box {
-            display: none;
-            margin-top: 20px;
-            padding: 16px 20px;
-            border-radius: 12px;
-            background: #ECFDF5;
-            border: 1px solid #6EE7B7;
-            color: #065F46;
-            font-weight: 600;
-            font-size: 15.5px;
         }
 
         .contact-info-stack {
@@ -706,16 +646,17 @@
         @media (max-width: 768px) {
             .header-content { justify-content: center; text-align: center; }
             .contact-banner h1 { font-size: 34px; }
-            .form-row { grid-template-columns: 1fr; }
             .emergency-content { text-align: center; justify-content: center; }
             .footer-grid { grid-template-columns: 1fr; text-align: center; }
             .footer-bottom { justify-content: center; text-align: center; }
+            .lead-iframe-wrapper { padding: 6px; }
+            .lead-iframe-wrapper iframe { min-height: 580px; }
         }
         @media (max-width: 480px) {
             .phone-btn { padding: 10px 20px; font-size: 15px; }
             .contact-banner h1 { font-size: 28px; }
             .btn-primary { width: 100%; text-align: center; }
-            .contact-form-card, .contact-info-card, .areas-mini-card { padding: 24px 20px; }
+            .contact-form-card, .contact-info-card, .areas-mini-card { padding: 22px 16px; }
             .direct-phone-link { font-size: 26px; }
         }
     </style>
@@ -795,65 +736,34 @@
                 <div class="contact-pill">⚡ 24/7 Dispatch • Florence, SC</div>
                 <h1>Contact Us for Fast <span>Electrical Help</span></h1>
                 <p>
-                    Need an emergency electrician in Florence, SC or surrounding Pee Dee communities? Call our 24/7 line for immediate help or send a request below for repairs, upgrades, and service estimates.
+                    Need an emergency electrician in Florence, SC or surrounding Pee Dee communities? Call our 24/7 line for immediate assistance or submit your service request in the form below.
                 </p>
                 <a href="tel:+18436284022" class="btn-primary">📞 Call 24/7: +1 (843)6284-022</a>
             </div>
         </div>
     </section>
 
-    <!-- Contact Form & Direct Info -->
+    <!-- Contact Lead Form & Direct Info -->
     <section id="contact-form-section" class="contact-page-section">
         <div class="container">
             <div class="contact-main-grid">
-                <!-- Left Column: Request Form -->
+                <!-- Left Column: Company LeadSmart Form -->
                 <div class="contact-form-card">
-                    <h2>Request Service or <span>Send a Message</span></h2>
+                    <h2>Get Connected With a <span>Local Electrician</span></h2>
                     <p>
-                        For urgent electrical hazards or power loss, calling <strong>+1 (843)6284-022</strong> is the fastest way to reach us. You can also share your details below:
+                        Complete the quick form below to send your request directly to our dispatch team, or call <strong>+1 (843)6284-022</strong> right away.
                     </p>
 
-                    <form id="contactForm">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="fullName">Your Name *</label>
-                                <input type="text" id="fullName" name="fullName" placeholder="John Smith" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="phoneNumber">Phone Number *</label>
-                                <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="(843) 555-0199" required>
-                            </div>
-                        </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="emailAddress">Email Address</label>
-                                <input type="email" id="emailAddress" name="emailAddress" placeholder="you@example.com">
-                            </div>
-                            <div class="form-group">
-                                <label for="serviceType">Service Needed</label>
-                                <select id="serviceType" name="serviceType">
-                                    <option value="Emergency Electrical Repair">24/7 Emergency Repair</option>
-                                    <option value="Power Outage / Breaker Issue">Power Outage / Breaker Issue</option>
-                                    <option value="Electrical Outlet / Wiring">Outlet or Wiring Repair</option>
-                                    <option value="Panel Upgrade">Panel Upgrade</option>
-                                    <option value="Lighting / EV / Generator">Lighting / EV / Generator</option>
-                                    <option value="Commercial Electrical">Commercial Electrical</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="messageDetails">How Can We Help? *</label>
-                            <textarea id="messageDetails" name="messageDetails" placeholder="Tell us about your electrical issue, location in Florence or nearby area, and whether it is urgent..." required></textarea>
-                        </div>
-
-                        <button type="submit" class="submit-btn">⚡ Send Service Request</button>
-
-                        <div class="form-success-box" id="formSuccessBox">
-                            ✓ Thank you! Your request has been received. For immediate 24/7 emergency dispatch, please call <strong>+1 (843)6284-022</strong>.
-                        </div>
-                    </form>
+                    <div class="lead-iframe-wrapper">
+                        <iframe
+                            src="https://leads.leadsmartinc.com/?api_key=eccf565586cda416df8b89f66df641fee9a1bcb8&affiliate_source=asmdszcnbasasw1&funnel=4&category=10&step=1&buttons=btn-success"
+                            width="600"
+                            height="545"
+                            frameborder="0"
+                            title="24 Hour Electrician Florence SC Service Request Form"
+                            loading="eager">
+                        </iframe>
+                    </div>
                 </div>
 
                 <!-- Right Column: Direct Contact & Service Info -->
@@ -1106,20 +1016,6 @@
                     }
                 }
             });
-        })();
-
-        // Contact Form Submission Feedback
-        (function() {
-            const contactForm = document.getElementById('contactForm');
-            const successBox = document.getElementById('formSuccessBox');
-
-            if (contactForm && successBox) {
-                contactForm.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    successBox.style.display = 'block';
-                    contactForm.reset();
-                });
-            }
         })();
 
         // Floating call button functionality - opens dialer on click
