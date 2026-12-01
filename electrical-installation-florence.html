@@ -10,11 +10,11 @@
     <meta property="og:title" content="Electrical Installation Florence, SC – Fast, Safe & Reliable">
     <meta property="og:description" content="Same-day electrical installation, panel upgrades, wiring & emergency repairs. Licensed & insured. Free inspection!">
     <meta property="og:type" content="website">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <style>
         :root {
             --primary: #0EA5E9;
@@ -600,34 +600,39 @@
         }
         .footer-bottom p { color: #64748B; font-size: 14px; }
 
-        /* Floating Call Button */
-        .floating-call {
-            position: fixed;
-            bottom: 30px; left: 50%;
-            transform: translateX(-50%);
-            z-index: 9999;
-            display: none;
+        /* ============ STICKY MOBILE CALL BAR (NEW - FIXED) ============ */
+        .sticky-mobile-bar { display: none; }
+        @media (max-width: 768px) {
+            .sticky-mobile-bar {
+                display: block;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 9999;
+                background: #ffffff;
+                border-top: 1px solid #e2e8f0;
+                box-shadow: 0 -6px 20px -10px rgba(0,0,0,0.25);
+            }
+            .sticky-mobile-bar a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                padding: 14px 0;
+                font-weight: 600;
+                font-size: 15px;
+                color: #ffffff;
+                background: #d97706;
+                text-decoration: none;
+                font-family: 'Oswald', sans-serif;
+                text-transform: uppercase;
+                letter-spacing: 0.03em;
+            }
+            .sticky-mobile-bar a:active { background: #b45309; }
+            .sticky-mobile-bar svg { width: 20px; height: 20px; }
+            body { padding-bottom: 56px; }
         }
-        .floating-call .call-btn {
-            display: flex; align-items: center; justify-content: center;
-            width: 70px; height: 70px;
-            background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
-            border-radius: 50%;
-            text-decoration: none;
-            color: var(--white);
-            font-size: 32px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3), 0 0 0 0 rgba(239,68,68,0.7);
-            animation: call-ripple 1.5s infinite;
-            transition: all 0.3s ease;
-        }
-        .floating-call .call-btn:active { transform: scale(0.92); }
-        @keyframes call-ripple {
-            0% { box-shadow: 0 0 0 0 rgba(239,68,68,0.7); }
-            70% { box-shadow: 0 0 0 20px rgba(239,68,68,0); }
-            100% { box-shadow: 0 0 0 0 rgba(239,68,68,0); }
-        }
-        @media (max-width: 768px) { .floating-call { display: block; } }
-        @media (min-width: 769px) { .floating-call { display: none; } }
 
         /* Responsive */
         @media (max-width: 1024px) {
@@ -725,7 +730,6 @@
             .btn-primary { width: 100%; text-align: center; padding: 15px 20px; font-size: 15px; }
             .areas-grid { grid-template-columns: 1fr; }
             .contact-features { flex-direction: column; gap: 15px; }
-            .floating-call .call-btn { width: 60px; height: 60px; font-size: 26px; }
             .contact-phone { font-size: 26px; }
         }
     </style>
@@ -773,9 +777,9 @@
                         </svg>
                     </span>
                     <div class="dropdown-menu">
-                        <a href="https://24hourelectricianflorencesc.com/emergency-electrician-florence-sc.html">Emergency Electrician</a>
-                        <a href="https://24hourelectricianflorencesc.com/lighting-electrician-florence.html">Lighting Electrician</a>
-                        <a href="https://24hourelectricianflorencesc.com/electrical-installation-florence.html">Electrical Installation</a>
+                        <a href='https://24hourelectricianflorencesc.com/emergency-electrician-florence-sc'>Emergency Electrician</a>
+                        <a href='https://24hourelectricianflorencesc.com/lighting-electrician-florence'>Lighting Electrician</a>
+                        <a href='https://24hourelectricianflorencesc.com/electrical-installation-florence'>Electrical Installation</a>
                         <a href="https://24hourelectricianflorencesc.com/general-electrician-florence-sc">General Electrician Services</a>
                         <a href="https://24hourelectricianflorencesc.com/commercial-electrician-florence-sc">Commercial Electrician</a>
                         <a href="https://24hourelectricianflorencesc.com/electrical-technicians-florence-sc">Electrical Technicians</a>
@@ -1051,7 +1055,7 @@
             <h2>Electrician Services by <span>Florence ZIP Code</span></h2>
             <p>We provide 24-hour electrician and emergency electrical services throughout Florence, SC. The ZIP codes below represent some of the Florence areas we serve.</p>
         </div>
-        
+
         <div class="areas-grid">
             <div class="area-item"><span>29501</span></div>
             <div class="area-item"><span>29505</span></div>
@@ -1089,7 +1093,7 @@
 <section class="contact-section" id="contact">
     <div class="container">
         <div class="contact-box">
-            <h2>Schedule Your <span style="color: var(--primary);">Free Electrical Inspection</span> – Electrical Installation Florence, Sc</h2>
+            <h2>Schedule Your <span style="color: var(--primary);">Free Electrical Inspection</span> – Electrical Installation Florence, SC</h2>
             <p>Don't wait until a small electrical issue turns into a major emergency. Protect your property, family, and peace of mind.</p>
             <a href="tel:+18436284022" class="contact-phone">+1 (843) 628-4022</a>
             <div class="contact-features">
@@ -1112,7 +1116,7 @@
                 <p>Your trusted local electrician serving Florence, SC and the Pee Dee region. Licensed, insured, and committed to providing exceptional electrical services 24 hours a day, 7 days a week.</p>
                 <p><strong>Call:</strong> <a href="tel:+18436284022" class="footer-phone">+1 (843)6284-022</a></p>
             </div>
-            
+
             <div class="footer-column">
                 <h4>Services</h4>
                 <ul>
@@ -1120,13 +1124,13 @@
                     <li><a href="https://24hourelectricianflorencesc.com/commercial-electrician-florence-sc" target="_blank">Commercial Electrician</a></li>
                     <li>Panel Upgrades</li>
                     <li><a href="https://24hourelectricianflorencesc.com/general-electrician-florence-sc" target="_blank">General Electrician Services</a></li>
-                    <li><a href="https://24hourelectricianflorencesc.com/electrical-installation-florence.html" target="_blank">Electrical Installation</a></li>
-                    <li><a href="https://24hourelectricianflorencesc.com/lighting-electrician-florence.html" target="_blank">Lighting Installation</a></li>
+                    <li><a href='https://24hourelectricianflorencesc.com/electrical-installation-florence' target='_blank'>Electrical Installation</a></li>
+                    <li><a href='https://24hourelectricianflorencesc.com/lighting-electrician-florence' target='_blank'>Lighting Installation</a></li>
                     <li>Generator Install</li>
                     <li>EV Chargers</li>
                 </ul>
             </div>
-            
+
             <div class="footer-column">
                 <h4>Service Areas</h4>
                 <ul>
@@ -1138,7 +1142,7 @@
                     <li>Timmonsville, SC</li>
                 </ul>
             </div>
-            
+
             <div class="footer-column">
                 <h4>Contact</h4>
                 <ul>
@@ -1150,14 +1154,12 @@
                     <li>24/7/365</li>
                     <li>Always Available</li>
                 </ul>
-                 <ul>
-                        <a href="https://24hourelectricianflorencesc.com/disclaimer" target="_blank">
-               Disclaimer 
-            </a>
-       </ul>
+                <ul>
+                    <li><a href="https://24hourelectricianflorencesc.com/disclaimer" target="_blank">Disclaimer</a></li>
+                </ul>
             </div>
         </div>
-        
+
         <div class="footer-bottom">
             <p>&copy; 2026 24hourelectricianflorence.com | All Rights Reserved</p>
             <p>Licensed Electrician | Florence, SC 29501</p>
@@ -1165,9 +1167,12 @@
     </div>
 </footer>
 
-<!-- Floating Call Button -->
-<div class="floating-call">
-    <a href="tel:+18436284022" class="call-btn"><span>📞</span></a>
+<!-- ================= STICKY MOBILE CALL BAR ================= -->
+<div class="sticky-mobile-bar">
+    <a href="tel:18436284022">
+        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M2 4a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V4z"/></svg>
+        Call Now to Talk to a Specialist
+    </a>
 </div>
 
 <!-- Schema -->
@@ -1194,13 +1199,7 @@
     }
 }
 </script>
-<!-- ================= STICKY MOBILE CALL BAR ================= -->
-<div class="sticky-mobile-bar">
-    <a href="tel:18436284022">
-        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M2 4a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V4z"/></svg>
-        Call Now to Talk to a Specialist
-    </a>
-</div>
+
 <!-- Scripts -->
 <script>
     // Header Menu + Dropdown
@@ -1237,7 +1236,7 @@
 
         document.addEventListener('click', function(e) {
             if (window.innerWidth <= 900) {
-                if (headerNav && !headerNav.contains(e.target) && 
+                if (headerNav && !headerNav.contains(e.target) &&
                     menuBtn && !menuBtn.contains(e.target)) {
                     headerNav.classList.remove('active');
                     if (dropdown) dropdown.classList.remove('open');
